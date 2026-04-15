@@ -45,10 +45,3 @@ streamlit run app.py
 3. **Simulate** — SimPy replays the detection in simulated time, showing each phase with timestamps.
 4. **Visualize** — the global WFG and per-site sub-graphs are drawn, with deadlock cycles highlighted.
 
-## Viva Points
-
-- A **cycle** in the WFG ⟺ **deadlock**.
-- Edge-chasing sends `probe(initiator, sender, receiver)` messages along WFG edges.
-- If a probe returns to its initiator, a deadlock is confirmed.
-- SimPy models the **asynchronous delays** of inter-site message passing.
-- Resolution: abort the youngest process in the cycle (victim selection).
